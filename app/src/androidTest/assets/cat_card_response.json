@@ -1,0 +1,11 @@
+{
+  "cat": {
+    "id": 1138,
+    "name": "Пепс",
+    "description": "Милашка",
+    "tags": null,
+    "gender": "male",
+    "likes": 10,
+    "dislikes": 0
+  }
+}

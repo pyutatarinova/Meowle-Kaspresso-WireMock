@@ -20,6 +20,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.mirror
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.MeowleTheme
+import androidx.compose.ui.platform.testTag
 
 private val THUMBS_UP_ICON_SIZE = 30.dp
 
@@ -54,7 +55,8 @@ fun VoteElement(
             colors = IconButtonDefaults.iconButtonColors(
                 contentColor = MaterialTheme.colorScheme.onPrimary,
                 disabledContentColor = MaterialTheme.colorScheme.primary
-            )
+            ),
+            modifier = if (isLike) Modifier.testTag("likeButton") else Modifier.testTag("dislikeButton")
         ) {
             Icon(
                 imageVector = Icons.Default.ThumbUp,

@@ -34,6 +34,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
@@ -190,6 +191,7 @@ private fun AddCatScreenContent(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(bottom = MaterialTheme.spacing.small)
+                .testTag("inputCatName")
         )
 
         MeowleDropdownMenu(
@@ -235,6 +237,7 @@ private fun AddCatScreenContent(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(top = MaterialTheme.spacing.medium)
+                .testTag("inputDescription")
         )
         Spacer(
             modifier = Modifier
@@ -247,6 +250,7 @@ private fun AddCatScreenContent(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(bottom = MaterialTheme.spacing.large)
+                .testTag("buttonAddCat")
         ) {
             Text(
                 text = stringResource(R.string.add_button_title),

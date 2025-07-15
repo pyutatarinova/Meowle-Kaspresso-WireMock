@@ -27,6 +27,7 @@ import ru.tinkoff.fintech.meowle.presentation.compose.ui.lazyListItemPosition
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.MeowleTheme
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.spacing
 import ru.tinkoff.fintech.meowle.presentation.shared.rating.RatingViewModel
+import androidx.compose.ui.platform.testTag
 
 /**
  * @author Ruslan Ganeev
@@ -69,6 +70,7 @@ private fun RatingScreenContent(
             )
 
             LazyColumn(
+                modifier = Modifier.testTag("catsRatingList"),
                 horizontalAlignment = Alignment.Start,
                 verticalArrangement = Arrangement.SpaceEvenly,
                 contentPadding = PaddingValues(

@@ -1,0 +1,11 @@
+{
+  "cats": [{
+    "id": 9601,
+    "name": "Пепс",
+    "description": "Милашка",
+    "tags": null,
+    "gender": "male",
+    "likes": 0,
+    "dislikes": 0
+  }]
+}
