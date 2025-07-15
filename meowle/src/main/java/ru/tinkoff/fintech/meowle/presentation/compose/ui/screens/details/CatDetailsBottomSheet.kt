@@ -21,6 +21,7 @@ import kotlinx.coroutines.launch
 import ru.tinkoff.fintech.meowle.R
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.MeowleTheme
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.spacing
+import androidx.compose.ui.platform.testTag
 
 /**
  * @author Ruslan Ganeev
@@ -84,12 +85,14 @@ private fun CatDetailsBottomSheetContent(
             maxLines = 5,
             modifier = Modifier
                 .padding(MaterialTheme.spacing.medium)
+                .testTag("editDescriptionField")
         )
         Button(
             onClick = onSaveCatDescription,
             shape = MaterialTheme.shapes.small,
             modifier = Modifier
                 .padding(MaterialTheme.spacing.medium)
+                .testTag("saveDescriptionButton")
         ) {
             Text(
                 text = stringResource(R.string.details_bottom_sheet_save_button),

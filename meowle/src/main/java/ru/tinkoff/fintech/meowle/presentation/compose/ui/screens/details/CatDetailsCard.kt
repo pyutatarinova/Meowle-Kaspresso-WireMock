@@ -34,6 +34,7 @@ import ru.tinkoff.fintech.meowle.presentation.compose.ui.elements.CatGenderIcon
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.elements.LoadingCatPhoto
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.MeowleTheme
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.spacing
+import androidx.compose.ui.platform.testTag
 
 /**
  * @author Ruslan Ganeev
@@ -72,7 +73,8 @@ fun CatDetailsCard(
                 Text(
                     text = "${cat.name}, ",
                     style = MaterialTheme.typography.titleLarge,
-                    color = MaterialTheme.colorScheme.onSurface
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.testTag("catName")
                 )
                 CatGenderIcon(gender = cat.gender)
             }
@@ -134,7 +136,8 @@ fun CatDetailsCard(
                     style = MaterialTheme.typography.titleSmall,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.testTag("catDescription")
                 )
                 Spacer(
                     modifier = Modifier
@@ -142,7 +145,8 @@ fun CatDetailsCard(
                 )
                 Button(
                     onClick = onEditButtonClicked,
-                    shape = MaterialTheme.shapes.medium
+                    shape = MaterialTheme.shapes.medium,
+                    modifier = Modifier.testTag("editDescriptionButton")
                 ) {
                     Text(
                         text = stringResource(R.string.details_change_description_button),

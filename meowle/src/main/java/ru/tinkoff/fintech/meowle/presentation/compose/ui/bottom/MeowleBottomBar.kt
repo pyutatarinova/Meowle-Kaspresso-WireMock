@@ -14,10 +14,13 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.tooling.preview.Preview
 import com.ramcosta.composedestinations.generated.destinations.SearchScreenDestination
+import com.ramcosta.composedestinations.generated.destinations.AddCatScreenDestination
+import com.ramcosta.composedestinations.generated.destinations.RatingScreenDestination
 import com.ramcosta.composedestinations.spec.DestinationSpec
 import com.ramcosta.composedestinations.spec.DirectionDestinationSpec
 import ru.tinkoff.fintech.meowle.R
 import ru.tinkoff.fintech.meowle.presentation.compose.ui.theme.MeowleTheme
+import androidx.compose.ui.platform.testTag
 
 /**
  * @author Ruslan Ganeev
@@ -62,6 +65,11 @@ fun MeowleBottomBar(
                             )
                         }
                     },
+                    modifier = when (destination.direction) {
+                        RatingScreenDestination -> Modifier.testTag("ratingTab")
+                        AddCatScreenDestination -> Modifier.testTag("addCatTab")
+                        else -> Modifier
+                    }
                 )
             }
         }

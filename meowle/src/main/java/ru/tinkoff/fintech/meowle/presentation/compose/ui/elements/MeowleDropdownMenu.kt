@@ -35,6 +35,7 @@ import ru.tinkoff.fintech.meowle.presentation.shared.menu.AddGenderOption
 import ru.tinkoff.fintech.meowle.presentation.shared.menu.GenderOption
 import ru.tinkoff.fintech.meowle.presentation.shared.menu.MenuOption
 import ru.tinkoff.fintech.meowle.presentation.shared.menu.OrderOption
+import androidx.compose.ui.platform.testTag
 
 /**
  * @author Ruslan Ganeev
@@ -96,6 +97,9 @@ fun MeowleDropdownMenu(
             ),
             modifier = Modifier
                 .menuAnchor()
+                .then(
+                    if (selectedOption is AddGenderOption) Modifier.testTag("inputGender") else Modifier
+                )
         )
 
         ExposedDropdownMenu(

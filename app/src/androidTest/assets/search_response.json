@@ -1,0 +1,38 @@
+{
+  "groups": [
+    {
+      "title": "П",
+      "cats": [
+        {
+          "id": 1138,
+          "name": "Пепс",
+          "description": "Очень милый котик",
+          "tags": null,
+          "gender": "male",
+          "likes": 10,
+          "dislikes": 0
+        },
+        {
+          "id": 1001,
+          "name": "Пепса",
+          "description": "Белый пушистый кот",
+          "tags": null,
+          "gender": "female",
+          "likes": 5,
+          "dislikes": 1
+        },
+        {
+          "id": 1002,
+          "name": "Пепсик",
+          "description": "Толстенький и ленивый",
+          "tags": null,
+          "gender": "male",
+          "likes": 7,
+          "dislikes": 0
+        }
+      ],
+      "count": 3
+    }
+  ],
+  "count": 1
+}
